@@ -1,1 +1,1 @@
-Welcome to the fukuro wiki!
+Fukuro is an open-source imageboard software based on Tinyboard.
